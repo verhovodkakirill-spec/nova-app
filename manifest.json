@@ -1,20 +1,19 @@
-
 {
-  "name": "NOVA Digital Space",
+  "name": "NOVA 2.0 — Your Personal Digital Space",
   "short_name": "NOVA",
-  "description": "Your Personal Digital Space",
+  "description": "Your personal digital space",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "background_color": "#090810",
+  "theme_color": "#090810",
   "orientation": "portrait",
-  "background_color": "#090a0f",
-  "theme_color": "#090a0f",
   "icons": [
     {
       "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
